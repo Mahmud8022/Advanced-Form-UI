@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Form UI</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="card">
+        <h2>User Registration</h2>
+
+        <!-- Name -->
+            <div class="section">
+                <label>Name</label>
+                <div class="row">
+                    <input type="text" placeholder="First Name">
+                    <input type="text" placeholder="Last Name">
+                </div>
+            </div>
+                <form>
+                      <!-- Contact -->
+             <div class="section">
+                <label>Contact</label>
+                <input type="email" placeholder="Email">
+                <input type="text" placeholder="Phone Number">
+            </div>
+           
+            <!-- Gender -->
+             <div class="section">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label><input type="radio"
+                name="gender"> Male</label>
+                    <label><input type="radio"
+                name="gender"> Female</label>
+                    <label><input type="radio"
+                name="gender"> Other</label>
+                </div>
+             </div>
+
+         <!-- Address -->
+          <div class="section">
+            <label>Address</label>
+            <textarea placeholder="write your address..."></textarea>
+          </div>
+
+          <!-- Skills -->
+           <div class="section">
+            <label>Skills</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox">
+                    HTML</label>
+                    <label><input type="checkbox">
+                    CSSL</label>
+                    <label><input type="checkbox">
+                JavaScript</label>
+                    <label><input type="checkbox">
+                    Python</label>
+                </div>
+           </div>
+
+           <!-- Country -->
+            <div class="section">
+                <label>Country</label>
+                <select>
+                    <option>Select Country</option>
+                    <option>Bangladesh</option>
+                    <option>India</option>
+                    <option>Srilanka</option>
+                    <option>Pakistan</option>
+                </select>
+            </div>
+
+            <!-- Login Info -->
+             <div class="section">
+                <label>Login Info</label>
+                <input type="text"placeholder="Username">
+                <input type="password" placeholder="password">
+             </div>
+
+                <button  type="submit">Submit</button>
+                
+                </form>
+                
+
+        <div class="footer">
+            HTML + CSS Practice Form
+        </div>
+    </div>
+</body>
+</html>
